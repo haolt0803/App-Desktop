@@ -1336,7 +1336,7 @@ namespace GestPipePowerPonit
                 string pythonExePath = "python";
                 string userFolder = $"user_{userId}";
                 //string userFolder = "user_691d8197db57fd91994a04f3";
-                string scriptFile = $@"C:\Users\lambo\Desktop\GestPipe\Test\hybrid_realtime_pipeline\code\{userFolder}\test_gesture_recognition.py";
+                string scriptFile = $@"D:\Semester9\codepython\hybrid_realtime_pipeline\code\{userFolder}\test_gesture_recognition.py";
 
                 Debug.WriteLine("Python exe path: " + pythonExePath);
                 Debug.WriteLine("Python script path: " + scriptFile);

@@ -333,10 +333,9 @@ namespace GestPipePowerPonit
         {
             try
             {
-                string pythonExePath = @"C:\Users\lambo\AppData\Local\Programs\Python\Python311\python.exe";
+                string pythonExePath = @"C:\Users\Admin\AppData\Local\Programs\Python\Python311\python.exe";
                 string userFolder = $"user_{_currentUserId}";
-                //string scriptFile = $@"D:\Semester9\codepython\hybrid_realtime_pipeline\code\{userFolder}\training_session_ml.py";
-                string scriptFile = $@"C:\Users\lambo\Desktop\GestPipe\Test\hybrid_realtime_pipeline\code\{userFolder}\training_session_ml.py";
+                string scriptFile = $@"D:\Semester9\codepython\hybrid_realtime_pipeline\code\{userFolder}\training_session_ml.py";
                 if (!File.Exists(scriptFile))
                 {
                     return;
